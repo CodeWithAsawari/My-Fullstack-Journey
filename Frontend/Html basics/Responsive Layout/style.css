@@ -1,0 +1,63 @@
+ * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* NAVBAR USING FLEXBOX */
+.navbar {
+  background: #222;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+}
+
+.navLinks a {
+  color: #fff;
+  margin: 0 12px;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+/* HERO SECTION */
+.hero {
+  background: #5cbdf8;
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+/* GRID GALLERY */
+.grid-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.card {
+  background: #eee;
+  padding: 40px 10px;
+  text-align: center;
+  font-size: 22px;
+  border-radius: 10px;
+}
+
+/* FOOTER */
+.footer {
+  background: #222;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+/* EXTRA MOBILE TWEAK */
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
